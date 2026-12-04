@@ -1,0 +1,32 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "sc": "https://schema.org/"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "FDA Telehealth Medication Shortage, Compounding & Cold-Chain Safety Dataset (2026)",
+  "description": "Structured 30-compound dataset detailing FDA approval classifications, Section 506E shortage status, 503A/503B compounding rules, delivery routes, and cold-chain storage specs.",
+  "url": "https://eptglobal.org/datasets/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "2026.12",
+  "datePublished": "2026-12-04",
+  "creator": {
+    "@type": "Organization",
+    "name": "EPT Global Medication Safety Research Desk",
+    "url": "https://eptglobal.org"
+  },
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "fda-meds-csv",
+      "name": "fda-telehealth-medication-safety-2026.csv",
+      "contentUrl": "https://eptglobal.org/datasets/fda-telehealth-medication-safety-2026.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "6615 B",
+      "sha256": "da228636c1b8cd28ae48d1799d44d161017f44074664ed745ef9dc92ce66cf33"
+    }
+  ]
+}

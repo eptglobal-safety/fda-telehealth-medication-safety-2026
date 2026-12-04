@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you cite this open dataset, please reference the permanent Zenodo DOI below."
+title: "FDA Telehealth Medication Shortage, Compounding & Cold-Chain Safety Dataset (2026)"
+version: "2026.12"
+date-released: "2026-12-04"
+doi: "10.5281/zenodo.24834085"
+url: "https://eptglobal.org/datasets/"
+license: CC-BY-4.0
+authors:
+  - name: "EPT Global Medication Safety Desk"
+    website: "https://eptglobal.org/datasets/"
